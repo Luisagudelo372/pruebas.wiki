@@ -1,4 +1,4 @@
-**Tasa de éxito general: 76.6%** (49/64 tareas completadas sin ayuda) | Meta >= 75% ✅
+**Tasa de éxito general: 76.6%** (49/64 tareas completadas sin ayuda) | Meta >= 75% 
 
 **Satisfacción general (1-5):** No reportada en los datos — **Tasa de abandono:** ~23.4% (15/64 intentos requirieron ayuda)
 
@@ -44,7 +44,7 @@
 | Renombrar el CTA de agregar medicamento a un paciente existente para que sea más descriptivo y distinguible del flujo de registro inicial | Baja | Hecho |
 | Hacer más visible el botón de guardar en la pantalla de edición del perfil del paciente | Baja | Hecho |
 
-**Cambios propuestos para futuro (Sprint 4+):**
+**Cambios propuestos para futuro:**
 
 | Mejora | Justificación |
 |--------|---------------|
